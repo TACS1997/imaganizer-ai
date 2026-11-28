@@ -1,0 +1,9 @@
+SigLIP 2 (google/siglip2-base-patch16-224)
+Copyright Google LLC. Licensed under the Apache License, Version 2.0 (see siglip2-Apache-2.0.txt).
+Source: https://huggingface.co/google/siglip2-base-patch16-224
+
+Modifications made for Imaganizer:
+- converted from PyTorch to ONNX format (separate image and text encoders, embeddings normalized to unit length);
+- text vocabulary reduced to lowercase Latin-script tokens (Portuguese, English and similar), 114,667 of 256,000;
+- weights stored in reduced precision: image encoder 16-bit; text encoder 16-bit with an 8-bit vocabulary table;
+- descriptions of the built-in suggestions pre-encoded into siglip_autocat.bin.
