@@ -7,3 +7,9 @@ Modifications made for Imaganizer:
 - text vocabulary reduced to lowercase Latin-script tokens (Portuguese, English and similar), 114,667 of 256,000;
 - weights stored in reduced precision: image encoder 16-bit; text encoder 16-bit with an 8-bit vocabulary table;
 - descriptions of the built-in suggestions pre-encoded into siglip_autocat.bin.
+
+SigLIP 2 Large (google/siglip2-large-patch16-256), for the optional Precise AI (release model-v2-large)
+Copyright Google LLC. Licensed under the Apache License, Version 2.0.
+Source: https://huggingface.co/google/siglip2-large-patch16-256
+Same modifications as above (image encoder 16-bit, 256x256 input; text encoder 16-bit with an 8-bit vocabulary
+table, vocabulary reduced to the same 114,667 tokens; built-in suggestions pre-encoded into siglip_large_autocat.bin).
