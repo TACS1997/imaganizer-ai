@@ -14,3 +14,7 @@ The app downloads these files once, the first time they're needed, checks each o
 ## Model and licence
 
 These files are a modified version of **SigLIP 2** ([google/siglip2-base-patch16-224](https://huggingface.co/google/siglip2-base-patch16-224)), © Google LLC, licensed under the [Apache License 2.0](LICENSE). The changes made for Imaganizer are listed in [NOTICE](NOTICE).
+
+## Privacy
+
+See the [privacy policy](https://tacs1997.github.io/imaganizer-ai/privacy).
